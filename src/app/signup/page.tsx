@@ -98,7 +98,7 @@ export default function SignupPage() {
             <label className="text-[10px] uppercase tracking-widest font-black text-white/40 ml-1">Email Address</label>
             <div className="relative">
               <Mail size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-white/30" />
-              <input type="email" name="email" value={formData.email} onChange={handleChange} placeholder="user@company.com" className="w-full bg-white/10 border border-white/10 rounded-2xl py-3.5 pl-11 pr-4 text-white text-sm focus:outline-none focus:border-purple-500 transition-all" required />
+              <input type="email" name="email" value={formData.email} onChange={handleChange} placeholder="Email address" className="w-full bg-white/10 border border-white/10 rounded-2xl py-3.5 pl-11 pr-4 text-white text-sm focus:outline-none focus:border-purple-500 transition-all" required />
             </div>
           </div>
 
