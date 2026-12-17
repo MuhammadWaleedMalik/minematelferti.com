@@ -59,7 +59,7 @@ export default function ContactPage() {
             </div>
             <div className="space-y-2">
               <label className="text-xs font-bold uppercase text-muted">Business Email</label>
-              <input type="email" className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-primary transition-colors" placeholder="john@company.com" />
+              <input type="email" className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-primary transition-colors" placeholder="contact@minematelferti.invalid" />
             </div>
             <div className="space-y-2">
               <label className="text-xs font-bold uppercase text-muted">Subject</label>
