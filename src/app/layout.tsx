@@ -4,7 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Minematelferti | Global Metals, Mining & Fertilizers Analysis",
+  icons: {"icon":"/minematelferti.png"},
+
+  title: "minematelferti",
   description: "Minematelferti is the leading independent source of analysis, prices, and consulting for the global metals, mining, and fertilizer industries.",
 };
 

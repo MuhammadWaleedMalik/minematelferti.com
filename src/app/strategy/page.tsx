@@ -220,8 +220,8 @@ const contactData = {
   heading: "Find Out More About CRU's Services",
   description: "CRU's unique services are the product of both our in-depth understanding of the markets and close contact with our customers. We want to hear from you.",
   address: "1st Floor, MidCity Place, 71 High Holborn, London, WC1V 6EA, United Kingdom",
-  phone: "+44 20 7903 2000",
-  email: "info@crugroup.com",
+  phone: "12345678",
+  email: "minematelferti@info.com",
 };
 
 // ============================================================================

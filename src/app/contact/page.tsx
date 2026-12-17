@@ -19,12 +19,12 @@ export default function ContactPage() {
               <ContactInfoItem 
                 icon={<Mail size={24} className="text-primary" />}
                 title="Email Us"
-                content="info@minematelferti.com"
+                content="minematelferti@info.com"
               />
               <ContactInfoItem 
                 icon={<Phone size={24} className="text-secondary" />}
                 title="Call Us"
-                content="+44 (0)20 7903 2000"
+                content="12345678"
               />
               <ContactInfoItem 
                 icon={<MapPin size={24} className="text-accent" />}

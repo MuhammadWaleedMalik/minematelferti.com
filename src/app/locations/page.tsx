@@ -3,12 +3,12 @@
 import { MapPin, Globe } from "lucide-react";
 
 const offices = [
-  { region: "Europe", city: "London", address: "1st Floor, MidCity Place, 71 High Holborn, London, WC1V 6EA", phone: "+44 20 7903 2000" },
-  { region: "Americas", city: "New York", address: "245 Park Avenue, 39th Floor, New York, NY 10167", phone: "+1 212 903 1000" },
-  { region: "Americas", city: "Santiago", address: "Av. Vitacura 2670, Piso 15, Las Condes, Santiago, Chile", phone: "+56 2 2331 1000" },
-  { region: "Asia Pacific", city: "Singapore", address: "10 Collyer Quay, #10-01 Ocean Financial Centre, Singapore 049315", phone: "+65 6773 1000" },
-  { region: "Asia Pacific", city: "Beijing", address: "Unit 1008, 10/F, China World Office 1, No. 1 Jianguomenwai Avenue, Beijing 100004", phone: "+86 10 6510 1000" },
-  { region: "Asia Pacific", city: "Sydney", address: "Level 25, 100 Mount Street, North Sydney, NSW 2060", phone: "+61 2 8903 1000" },
+  { region: "Europe", city: "London", address: "1st Floor, MidCity Place, 71 High Holborn, London, WC1V 6EA", phone: "12345678" },
+  { region: "Americas", city: "New York", address: "245 Park Avenue, 39th Floor, New York, NY 10167", phone: "12345678" },
+  { region: "Americas", city: "Santiago", address: "Av. Vitacura 2670, Piso 15, Las Condes, Santiago, Chile", phone: "12345678" },
+  { region: "Asia Pacific", city: "Singapore", address: "10 Collyer Quay, #10-01 Ocean Financial Centre, Singapore 049315", phone: "12345678" },
+  { region: "Asia Pacific", city: "Beijing", address: "Unit 1008, 10/F, China World Office 1, No. 1 Jianguomenwai Avenue, Beijing 100004", phone: "12345678" },
+  { region: "Asia Pacific", city: "Sydney", address: "Level 25, 100 Mount Street, North Sydney, NSW 2060", phone: "12345678" },
 ];
 
 export default function LocationsPage() {
