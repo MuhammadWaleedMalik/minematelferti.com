@@ -29,7 +29,7 @@ export default function PressPage() {
             <p className="text-sm text-muted mb-6">For media inquiries, please contact our global communications team.</p>
             <div className="space-y-2 text-sm">
               <div className="font-bold">Email:</div>
-              <div className="text-primary">minematelferti@info.com</div>
+              <div className="text-primary">contact@minematelferti.invalid</div>
               <div className="pt-4 font-bold">Phone:</div>
               <div className="text-muted">+44 (0)20 7903 2000</div>
             </div>

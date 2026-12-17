@@ -16,7 +16,7 @@ const Footer = () => {
             <p>WC1V 6EA</p>
             <p>United Kingdom</p>
           </div>
-          <p className="text-sm font-bold pt-4">+44 20 7903 2000</p>
+          <p className="text-sm font-bold pt-4">12345678</p>
           
           {/* ISO Logo Placeholder */}
           <div className="pt-4">

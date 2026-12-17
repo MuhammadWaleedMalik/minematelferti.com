@@ -23,6 +23,8 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
       </head>
       <body className="antialiased selection:bg-primary/30">
+        <div data-domain-logo="true" style={{padding:"8px clamp(12px, 4vw, 56px)",borderBottom:"1px solid #d9dde3",background:"#fbfcfd",color:"#161d25"}}><a href="/" aria-label="minematelferti.com home" style={{display:"inline-flex",alignItems:"center",gap:8,color:"inherit",fontWeight:700,textDecoration:"none"}}><img src="/minematelferti.png" alt="" width="32" height="32" style={{objectFit:"contain"}} />minematelferti.com</a></div>
+        
         <Header />
         <main className="min-h-screen pt-[104px]">
           {children}

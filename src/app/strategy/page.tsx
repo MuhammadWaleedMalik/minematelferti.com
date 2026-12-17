@@ -221,7 +221,7 @@ const contactData = {
   description: "CRU's unique services are the product of both our in-depth understanding of the markets and close contact with our customers. We want to hear from you.",
   address: "1st Floor, MidCity Place, 71 High Holborn, London, WC1V 6EA, United Kingdom",
   phone: "12345678",
-  email: "minematelferti@info.com",
+  email: "contact@minematelferti.invalid",
 };
 
 // ============================================================================

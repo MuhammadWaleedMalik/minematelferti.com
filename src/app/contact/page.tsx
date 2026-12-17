@@ -19,7 +19,7 @@ export default function ContactPage() {
               <ContactInfoItem 
                 icon={<Mail size={24} className="text-primary" />}
                 title="Email Us"
-                content="minematelferti@info.com"
+                content="contact@minematelferti.invalid"
               />
               <ContactInfoItem 
                 icon={<Phone size={24} className="text-secondary" />}
