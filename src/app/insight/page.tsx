@@ -241,14 +241,14 @@ export default function InsightPage() {
   const [showRightArrow2, setShowRightArrow2] = useState(true);
   const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
 
-  const scroll = (direction: "left" | "right", containerRef: React.RefObject<HTMLDivElement>) => {
+  const scroll = (direction: "left" | "right", containerRef: React.RefObject<HTMLDivElement | null>) => {
     if (containerRef.current) {
       const scrollAmount = 350;
       containerRef.current.scrollBy({ left: direction === "left" ? -scrollAmount : scrollAmount, behavior: "smooth" });
     }
   };
 
-  const checkScroll = (containerRef: React.RefObject<HTMLDivElement>, setLeft: (val: boolean) => void, setRight: (val: boolean) => void) => {
+  const checkScroll = (containerRef: React.RefObject<HTMLDivElement | null>, setLeft: (val: boolean) => void, setRight: (val: boolean) => void) => {
     if (containerRef.current) {
       const { scrollLeft, scrollWidth, clientWidth } = containerRef.current;
       setLeft(scrollLeft > 0);
